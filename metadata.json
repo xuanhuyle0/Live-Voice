@@ -1,0 +1,6 @@
+{
+  "name": "LiveBridge Voice Translator",
+  "description": "Minimalist real-time speech-to-speech translator for 70+ languages focused on Vietnamese, English, and Korean with face-to-face mode, anonymous privacy, dark mode, and PDF export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

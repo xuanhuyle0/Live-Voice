@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for a minimalist, high-contrast real-time speech-to-speech translator supporting 70+ languages (focused on Vietnamese, English, and Korean) with face-to-face flip mode, live streaming translation finalized on \"Finish Speaking\", smart VAD, speaker/text-only modes, animated speaking/translating/completed states, browser history with anonymous mode, dark mode, multilingual UI (VI/EN/KO), Unicode PDF export, and an optional editable layered SVG phrase card studio.",
+  "updatedAt": "2026-12-17T05:36:57.892526876Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
